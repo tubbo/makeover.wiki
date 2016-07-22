@@ -1,0 +1,1 @@
+This is the future home of *Makeover Guides*. It will be updated soon.
